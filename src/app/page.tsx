@@ -48,7 +48,7 @@ export default function HomePage() {
         {/* Background image */}
         <div style={{
           position: "absolute", inset: 0,
-          backgroundImage: "url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1800&q=80')",
+          backgroundImage: "url('/1.jpeg')",
           backgroundSize: "cover", backgroundPosition: "center",
         }} className="h-fade" />
         {/* Gradient overlay */}
@@ -170,18 +170,18 @@ export default function HomePage() {
                 <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
                   <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                     <div className="img-hover" style={{ height: "200px", overflow: "hidden" }}>
-                      <div className="img-bg" style={{ height: "100%", backgroundImage: "url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80')", backgroundSize: "cover", backgroundPosition: "center" }} />
+                      <div className="img-bg" style={{ height: "100%", backgroundImage: "url('/2.jpeg')", backgroundSize: "cover", backgroundPosition: "center" }} />
                     </div>
                     <div className="img-hover" style={{ height: "140px", overflow: "hidden" }}>
-                      <div className="img-bg" style={{ height: "100%", backgroundImage: "url('https://images.unsplash.com/photo-1464207687429-750564970381?w=600&q=80')", backgroundSize: "cover", backgroundPosition: "center" }} />
+                      <div className="img-bg" style={{ height: "100%", backgroundImage: "url('/3.jpeg')", backgroundSize: "cover", backgroundPosition: "center" }} />
                     </div>
                   </div>
                   <div style={{ display: "flex", flexDirection: "column", gap: "12px", paddingTop: "36px" }}>
                     <div className="img-hover" style={{ height: "140px", overflow: "hidden" }}>
-                      <div className="img-bg" style={{ height: "100%", backgroundImage: "url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80')", backgroundSize: "cover", backgroundPosition: "center" }} />
+                      <div className="img-bg" style={{ height: "100%", backgroundImage: "url('/4.jpeg')", backgroundSize: "cover", backgroundPosition: "center" }} />
                     </div>
                     <div className="img-hover" style={{ height: "200px", overflow: "hidden" }}>
-                      <div className="img-bg" style={{ height: "100%", backgroundImage: "url('https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=600&q=80')", backgroundSize: "cover", backgroundPosition: "center" }} />
+                      <div className="img-bg" style={{ height: "100%", backgroundImage: "url('/5.jpeg')", backgroundSize: "cover", backgroundPosition: "center" }} />
                     </div>
                   </div>
                 </div>
@@ -236,7 +236,7 @@ export default function HomePage() {
       {/* ── RED BANNER ───────────────────────────────────── */}
       <section className="red-banner" style={{
         position: "relative", overflow: "hidden",
-        backgroundImage: "url('https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=1800&q=80')",
+        backgroundImage: "url('/6.jpeg')",
         backgroundSize: "cover", backgroundPosition: "center",
       }}>
         <div style={{ position: "absolute", inset: 0, background: "rgba(180,0,0,0.92)" }} />

@@ -42,7 +42,7 @@ export default function ServicesPage() {
   return (
     <>
       {/* Hero */}
-      <section className="page-hero" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1800&q=80')" }}>
+      <section className="page-hero" style={{ backgroundImage: "url('/7.jpeg')" }}>
         <div className="page-hero-overlay" />
         <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: "5px", background: R }} />
         <div className="container">

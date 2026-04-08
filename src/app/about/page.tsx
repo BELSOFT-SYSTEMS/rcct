@@ -31,7 +31,7 @@ export default function AboutPage() {
   return (
     <>
       {/* Hero */}
-      <section className="page-hero" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1800&q=80')" }}>
+      <section className="page-hero" style={{ backgroundImage: "url('/9.jpeg')" }}>
         <div className="page-hero-overlay" />
         <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: "5px", background: R }} />
         <div className="container">
@@ -144,6 +144,59 @@ export default function AboutPage() {
                 </div>
               </ScrollReveal>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Partners & Countries */}  
+      <section style={{ background: "#F7F7F5" }} className="section-pad">
+        <div className="container">
+          <ScrollReveal animation="reveal" className="text-center" style={{ marginBottom: "64px" }}>
+            <span className="label">Our Network</span>
+            <div style={{ width: "40px", height: "3px", background: R, margin: "12px auto 20px" }} />
+            <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(2rem,4vw,3rem)", fontWeight: 700, color: "#0A0A0A" }}>Partners & Countries Covered</h2>
+          </ScrollReveal>
+          <div className="grid md:grid-cols-2 gap-12">
+            <ScrollReveal animation="reveal-left">
+              <div style={{ background: "white", padding: "40px", borderRadius: "8px", boxShadow: "0 4px 20px rgba(0,0,0,0.05)" }}>
+                <h3 style={{ fontFamily: "var(--font-display)", fontSize: "24px", fontWeight: 700, color: "#0A0A0A", marginBottom: "24px" }}>Our Partners</h3>
+                <ul style={{ listStyle: "none", padding: 0 }}>
+                  {["Plateau State Govt", "Sustainable Development Goals (SDGs)", "Kaduna State Govt", "Bauchi State Govt", "ZTE"].map((partner, i) => (
+                    <li key={i} style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "16px", color: "#4A4A4A", fontSize: "16px" }}>
+                      <div style={{ width: "8px", height: "8px", background: R, borderRadius: "50%", flexShrink: 0 }} />
+                      {partner}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </ScrollReveal>
+            <ScrollReveal animation="reveal-right" delay={1}>
+              <div style={{ background: "white", padding: "40px", borderRadius: "8px", boxShadow: "0 4px 20px rgba(0,0,0,0.05)" }}>
+                <h3 style={{ fontFamily: "var(--font-display)", fontSize: "24px", fontWeight: 700, color: "#0A0A0A", marginBottom: "24px" }}>Countries Covered</h3>
+                <ul style={{ listStyle: "none", padding: 0 }}>
+                  <li style={{ marginBottom: "16px", color: "#4A4A4A", fontSize: "16px" }}>
+                    <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "8px" }}>
+                      <div style={{ width: "8px", height: "8px", background: R, borderRadius: "50%", flexShrink: 0 }} />
+                      <strong>Benin Republic</strong>
+                    </div>
+                    <div style={{ marginLeft: "20px", fontSize: "14px", color: "#666" }}>PDRHD Project Benin</div>
+                  </li>
+                  <li style={{ marginBottom: "16px", color: "#4A4A4A", fontSize: "16px" }}>
+                    <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "8px" }}>
+                      <div style={{ width: "8px", height: "8px", background: R, borderRadius: "50%", flexShrink: 0 }} />
+                      <strong>Mali Republic</strong>
+                    </div>
+                    <div style={{ marginLeft: "20px", fontSize: "14px", color: "#666" }}>700km survey from Mali north Somadougou, Bandiagara to Quinzambougou</div>
+                  </li>
+                  <li style={{ color: "#4A4A4A", fontSize: "16px" }}>
+                    <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
+                      <div style={{ width: "8px", height: "8px", background: R, borderRadius: "50%", flexShrink: 0 }} />
+                      <strong>Burkina Faso</strong>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </ScrollReveal>
           </div>
         </div>
       </section>

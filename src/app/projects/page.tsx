@@ -25,7 +25,7 @@ const projects = [
 export default function ProjectsPage() {
   return (
     <>
-      <section className="page-hero" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=1800&q=80')" }}>
+      <section className="page-hero" style={{ backgroundImage: "url('/8.jpeg')" }}>
         <div className="page-hero-overlay" />
         <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: "5px", background: R }} />
         <div className="container">
