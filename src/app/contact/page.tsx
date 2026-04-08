@@ -31,7 +31,7 @@ export default function ContactPage() {
   return (
     <>
       {/* Hero */}
-      <section className="page-hero" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1800&q=80')" }}>
+      <section className="page-hero" style={{ backgroundImage: "url('/10.jpeg')" }}>
         <div className="page-hero-overlay" />
         <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: "5px", background: R }} />
         <div className="container">
