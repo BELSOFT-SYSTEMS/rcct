@@ -101,8 +101,8 @@ export default function Footer() {
               </li>
               <li style={{ display: "flex", gap: "14px" }}>
                 <Mail size={14} style={{ color: "#CC0000", flexShrink: 0, marginTop: "2px" }} />
-                <a href="mailto:info@rtccconcepts.com" className="footer-contact-link">
-                  info@rtccconcepts.com
+                <a href="mailto:Info.rtccconceptsltd@gmail.com" className="footer-contact-link">
+                  Info.rtccconceptsltd@gmail.com
                 </a>
               </li>
             </ul>
