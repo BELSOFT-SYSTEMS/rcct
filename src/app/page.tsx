@@ -234,38 +234,85 @@ export default function HomePage() {
       </section>
 
       {/* ── RED BANNER ───────────────────────────────────── */}
-      <section className="red-banner" style={{
-        position: "relative", overflow: "hidden",
-        backgroundImage: "url('/6.jpeg')",
-        backgroundSize: "cover", backgroundPosition: "center",
-      }}>
-        <div style={{ position: "absolute", inset: 0, background: "rgba(180,0,0,0.92)" }} />
-        <div className="container-full" style={{ textAlign: "center", padding: "100px 0" }}>
-          <ScrollReveal animation="reveal">
-            <div style={{ width: "40px", height: "3px", background: "rgba(255,255,255,0.4)", margin: "0 auto 32px" }} />
-            <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(2rem,5vw,3.6rem)", fontWeight: 700, color: "white", lineHeight: 1.1, marginBottom: "24px" }}>
-              Passion For Business Is Our Pride.<br /><em>Quality Is Ensured.</em>
-            </h2>
-            <p style={{ color: "rgba(255,255,255,0.78)", fontSize: "17px", lineHeight: "1.8", maxWidth: "560px", margin: "0 auto 48px" }}>
-              We don&apos;t just deliver projects — we deliver promises. Every contract, every site, every client gets our absolute best.
-            </p>
-            <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "16px" }}>
-              <Link href="/contact" className="btn-white">
-                Start a Project <ArrowRight size={16} />
-              </Link>
-              <Link href="/about" style={{
-                display: "inline-flex", alignItems: "center", gap: "10px",
-                padding: "14px 34px", border: "2px solid rgba(255,255,255,0.45)",
-                color: "white", fontWeight: 600, fontSize: "13px",
-                letterSpacing: "0.08em", textTransform: "uppercase",
-                textDecoration: "none", transition: "border-color 0.25s",
-              }}>
-                About RTCC
-              </Link>
-            </div>
-          </ScrollReveal>
-        </div>
-      </section>
+      <section 
+  className="red-banner" 
+  style={{ 
+    position: "relative", 
+    overflow: "hidden", 
+    backgroundImage: "url('/6.jpeg')", 
+    backgroundSize: "cover", 
+    backgroundPosition: "center", 
+    backgroundColor: "rgba(180,0,0,0.92)", 
+    backgroundBlendMode: "multiply" 
+  }}
+>
+  <div className="container-full" style={{ textAlign: "center", padding: "100px 0" }}>
+    <ScrollReveal animation="reveal">
+      <div 
+        style={{ 
+          width: "40px", 
+          height: "3px", 
+          background: "rgba(255,255,255,0.4)", 
+          margin: "0 auto 32px" 
+        }} 
+      />
+      <h2 
+        style={{ 
+          fontFamily: "var(--font-display)", 
+          fontSize: "clamp(2rem,5vw,3.6rem)", 
+          fontWeight: 700, 
+          color: "white", 
+          lineHeight: 1.1, 
+          marginBottom: "24px" 
+        }}
+      >
+        Passion For Business Is Our Pride.<br /><em>Quality Is Ensured.</em>
+      </h2>
+      <p 
+        style={{ 
+          color: "rgba(255,255,255,0.78)", 
+          fontSize: "17px", 
+          lineHeight: "1.8", 
+          maxWidth: "560px", 
+          margin: "0 auto 48px" 
+        }}
+      >
+        We don&apos;t just deliver projects — we deliver promises. Every contract, every site, every client gets our absolute best.
+      </p>
+      <div 
+        style={{ 
+          display: "flex", 
+          flexWrap: "wrap", 
+          justifyContent: "center", 
+          gap: "16px" 
+        }}
+      >
+        <Link href="/contact" className="btn-white">
+          Start a Project <ArrowRight size={16} />
+        </Link>
+        <Link 
+          href="/about" 
+          style={{ 
+            display: "inline-flex", 
+            alignItems: "center", 
+            gap: "10px", 
+            padding: "14px 34px", 
+            border: "2px solid rgba(255,255,255,0.45)", 
+            color: "white", 
+            fontWeight: 600, 
+            fontSize: "13px", 
+            letterSpacing: "0.08em", 
+            textTransform: "uppercase", 
+            textDecoration: "none", 
+            transition: "border-color 0.25s" 
+          }}
+        >
+          About RTCC
+        </Link>
+      </div>
+    </ScrollReveal>
+  </div>
+</section>
 
       {/* ── PROJECTS ─────────────────────────────────────── */}
       <section style={{ background: "#F7F7F5" }} className="section-pad">

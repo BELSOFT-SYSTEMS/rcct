@@ -47,7 +47,7 @@ export default function ProjectsPage() {
       {/* Stats */}
       <div style={{ background: "#0A0A0A", padding: "56px 0" }}>
         <div className="container grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-          {[{value:"16+",label:"Major Projects"},{value:"5+",label:"Nigerian States"},{value:"2",label:"Countries"},{value:"8+",label:"Key Clients"}].map(({value,label}, i) => (
+          {[{value:"100+",label:"Major Projects"},{value:"36+",label:"Nigerian States"},{value:"5+",label:"Countries"},{value:"20+",label:"Key Clients"}].map(({value,label}, i) => (
             <ScrollReveal key={label} animation="reveal" delay={(i+1) as any}>
               <div style={{ fontFamily: "var(--font-display)", fontSize: "clamp(2.4rem,4vw,3.2rem)", fontWeight: 700, color: R, marginBottom: "8px" }}>{value}</div>
               <div style={{ fontFamily: "var(--font-mono)", fontSize: "10px", letterSpacing: "0.16em", textTransform: "uppercase", color: "#666" }}>{label}</div>

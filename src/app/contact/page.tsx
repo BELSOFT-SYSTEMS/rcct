@@ -24,7 +24,7 @@ export default function ContactPage() {
   const info = [
     { icon:MapPin, label:"Head Office",     content: <p style={{ color:"#4A4A4A", fontSize:"14px", lineHeight:"1.75" }}>Suite 6, Second Floor, Shema Complex,<br />Asokoro Extension, FCT Abuja, Nigeria</p> },
     { icon:Phone,  label:"Phone",           content: <div style={{ display:"flex", flexDirection:"column", gap:"6px" }}><a href="tel:+2348022200927" style={{ color:"#4A4A4A", fontSize:"14px", textDecoration:"none" }}>+234 802 220 0927</a><a href="tel:+2348133198124" style={{ color:"#4A4A4A", fontSize:"14px", textDecoration:"none" }}>+234 813 319 8124</a><a href="tel:+22959970859" style={{ color:"#4A4A4A", fontSize:"14px", textDecoration:"none" }}>+229 599 70859</a></div> },
-    { icon:Mail,   label:"Email",           content: <a href="mailto:info@rtccconcepts.com" style={{ color:"#4A4A4A", fontSize:"14px", textDecoration:"none" }}>info@rtccconcepts.com</a> },
+    { icon:Mail,   label:"Email",           content: <a href="mailto:Info.rtccconceptsltd@gmail.com" style={{ color:"#4A4A4A", fontSize:"14px", textDecoration:"none" }}>Info.rtccconceptsltd@gmail.com</a> },
     { icon:Clock,  label:"Business Hours",  content: <div><p style={{ color:"#4A4A4A", fontSize:"14px" }}>Mon – Fri: 8:00 AM – 6:00 PM</p><p style={{ color:"#4A4A4A", fontSize:"14px" }}>Sat: 9:00 AM – 2:00 PM</p></div> },
   ];
 
